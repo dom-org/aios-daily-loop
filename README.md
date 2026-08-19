@@ -13,17 +13,20 @@ All four skills write to a `planning/` folder (`planning/weeks/` and `planning/d
 
 ## Install (recommended): by prompt
 
-Open Claude Code inside your AIS-OS and paste:
+Open your AI agent inside your AIS-OS workspace and paste:
 
 ```
-Install the skills from this repository into my AIS-OS: https://github.com/dom-org/aios-daily-loop
+Install the skills from this repository into my workspace, following its INSTALL.md: https://github.com/dom-org/aios-daily-loop
 ```
 
-Claude Code will clone the repository, copy the 4 skill folders into your `.claude/skills/`, and confirm the install.
+The agent will clone the repository, read [INSTALL.md](INSTALL.md), and apply the variant for its own host: Claude Code (`.claude/skills/`), Cursor, GitHub Copilot, Codex CLI, or the universal fallback (skills folder + a trigger table in your `AGENTS.md`). Works with any agent that can read files and follow instructions.
 
 ## Manual install
 
-Download this repository (Code > Download ZIP) and copy the 4 folders from `.claude/skills/` (`plan-week`, `start-day`, `update-day`, `end-day`) into the `.claude/skills/` folder of your AIS-OS.
+Download this repository (Code > Download ZIP), then:
+
+- **Claude Code:** copy the 4 folders from `skills/` into `.claude/skills/` of your AIS-OS.
+- **Any other agent:** copy `skills/` into your workspace as `agent-skills/` and add the trigger table from [INSTALL.md](INSTALL.md) to your agent's instructions file (`AGENTS.md` or equivalent).
 
 ## Requirements
 
