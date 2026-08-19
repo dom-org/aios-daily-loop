@@ -1,44 +1,44 @@
 # aios-daily-loop
 
-4 skills que completam o loop diario do kit [AIS-OS](https://github.com/nateherkai/AIS-OS): semana, dia, meio do dia, fim do dia.
+4 skills that complete the daily loop of the [AIS-OS](https://github.com/nateherkai/AIS-OS) kit: week, day, mid-day, end of day.
 
-| Skill | O que faz |
+| Skill | What it does |
 |---|---|
-| `/plan-week` | Planeja a semana: le o plano anterior, as notas diarias e suas prioridades, entrevista voce se algo estiver vago, e escreve o plano da semana. |
-| `/start-day` | Abre o dia: le o plano da semana e a nota de ontem, pergunta como voce esta, e escreve o plano de hoje em blocos de tempo com a primeira acao clara. |
-| `/update-day` | Ajusta o meio do dia: compara o que foi feito com o plano da manha, pergunta o que mudou, destrava decisoes paradas e replaneja as horas restantes. |
-| `/end-day` | Fecha o dia: passada rapida de feito / nao feito, lista o que rola para amanha e encerra a nota. |
+| `/plan-week` | Plans your week: reads the previous plan, the daily notes, and your priorities, interviews you if anything is vague, and writes the week plan. |
+| `/start-day` | Opens the day: reads the week plan and yesterday's note, asks how you are, and writes today's plan in time blocks with a clear first action. |
+| `/update-day` | Adjusts mid-day: compares what got done against the morning plan, asks what changed, unblocks stalled decisions, and re-plans the remaining hours. |
+| `/end-day` | Closes the day: a quick done / not-done pass, lists what rolls over to tomorrow, and closes the note. |
 
-As quatro skills escrevem em uma pasta `planning/` (`planning/weeks/` e `planning/days/`), criada automaticamente na primeira execucao. O kit ja antecipa esse tipo de crescimento no `EXPANSIONS.md` dele; esta e uma extensao natural da estrutura.
+All four skills write to a `planning/` folder (`planning/weeks/` and `planning/days/`), created automatically on first run. The kit already anticipates this kind of growth in its `EXPANSIONS.md`; this is a natural extension of the structure.
 
-## Instalacao (recomendada): por prompt
+## Install (recommended): by prompt
 
-Abra o Claude Code dentro do seu AIS-OS e cole:
+Open Claude Code inside your AIS-OS and paste:
 
 ```
-Instala as skills deste repositorio no meu AIS-OS: https://github.com/dom-org/aios-daily-loop
+Install the skills from this repository into my AIS-OS: https://github.com/dom-org/aios-daily-loop
 ```
 
-O Claude Code vai clonar o repositorio, copiar as 4 pastas de skills para o seu `.claude/skills/` e confirmar a instalacao.
+Claude Code will clone the repository, copy the 4 skill folders into your `.claude/skills/`, and confirm the install.
 
-## Instalacao manual
+## Manual install
 
-Baixe este repositorio (Code > Download ZIP) e copie as 4 pastas de `.claude/skills/` (`plan-week`, `start-day`, `update-day`, `end-day`) para a pasta `.claude/skills/` do seu AIS-OS.
+Download this repository (Code > Download ZIP) and copy the 4 folders from `.claude/skills/` (`plan-week`, `start-day`, `update-day`, `end-day`) into the `.claude/skills/` folder of your AIS-OS.
 
-## Requisitos
+## Requirements
 
-- O kit [AIS-OS](https://github.com/nateherkai/AIS-OS) instalado.
-- Onboarding rodado (`/onboard`), para que `context/priorities.md` e os demais arquivos de contexto existam.
+- The [AIS-OS](https://github.com/nateherkai/AIS-OS) kit installed.
+- Onboarding completed (`/onboard`), so that `context/priorities.md` and the other context files exist.
 
-## Como usar
+## How to use
 
-O ciclo:
+The cycle:
 
-- **Segunda:** `/plan-week`
-- **Toda manha:** `/start-day`
-- **Meio do dia (quantas vezes precisar):** `/update-day`
-- **Toda noite:** `/end-day`
+- **Monday:** `/plan-week`
+- **Every morning:** `/start-day`
+- **Mid-day (as many times as needed):** `/update-day`
+- **Every evening:** `/end-day`
 
-## Creditos
+## Credits
 
-Skills criadas pela DOM como extensao do kit [AIS-OS do Nate Herk](https://github.com/nateherkai/AIS-OS), companion da masterclass dele. Licenca MIT, igual ao kit.
+Skills created by DOM as an extension of [Nate Herk's AIS-OS kit](https://github.com/nateherkai/AIS-OS), companion to his masterclass. MIT license, same as the kit.
